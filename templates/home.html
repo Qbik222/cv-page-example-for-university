@@ -76,8 +76,53 @@
       </ul>
     </div>
     <div class="col-lg-6">
-      <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-lg">
-        <iframe src="https://www.youtube.com/embed/Q33KBiDriJY" title="Front-End Development" allowfullscreen></iframe>
+      <div id="portfolioCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="0" class="active"
+                  aria-current="true" aria-label="Слайд 1"></button>
+          <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+          <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <a href="#" class="d-block text-decoration-none">
+              <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=1200&q=80"
+                   class="d-block w-100" alt="Демо промо-проєкту 1">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+                <h3 class="h5 text-white mb-1">Promo Campaign Dashboard</h3>
+                <p class="mb-0 text-white-50">React, REST API, анімовані метрики</p>
+              </div>
+            </a>
+          </div>
+          <div class="carousel-item">
+            <a href="#" class="d-block text-decoration-none">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+                   class="d-block w-100" alt="Демо промо-проєкту 2">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+                <h3 class="h5 text-white mb-1">Affiliate Landing Page</h3>
+                <p class="mb-0 text-white-50">Адаптивна верстка, jQuery, аналітика</p>
+              </div>
+            </a>
+          </div>
+          <div class="carousel-item">
+            <a href="#" class="d-block text-decoration-none">
+              <img src="https://images.unsplash.com/photo-1559027615-ce3eb7cb87c1?auto=format&fit=crop&w=1200&q=80"
+                   class="d-block w-100" alt="Демо промо-проєкту 3">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+                <h3 class="h5 text-white mb-1">Interactive Gamification</h3>
+                <p class="mb-0 text-white-50">Canvas, анімації, Node.js backend</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Попередній</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Наступний</span>
+        </button>
       </div>
     </div>
   </div>
