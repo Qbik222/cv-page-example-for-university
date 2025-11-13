@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block title %}Yurii Ihnatov | Головна{% endblock %}
+
+{% block content %}
+<section class="hero mb-5">
+  <div class="row align-items-center">
+    <div class="col-lg-7">
+      <span class="badge bg-success mb-3">Middle Front-End Developer</span>
+      <h1 class="display-5 fw-bold mb-3">Юрій Ігнатов</h1>
+      <p class="lead mb-4">
+        Front-End розробник з досвідом створення промо-проєктів, інтеграцію з REST API та оптимізацію продуктивності.
+        Менторю джуніорів, працюю з сучасним стеком JavaScript.
+      </p>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="btn btn-success btn-lg" href="{{ url_for('experience') }}">Переглянути досвід</a>
+        <a class="btn btn-outline-light btn-lg" href="{{ url_for('contact') }}">Зв'язатися зі мною</a>
+      </div>
+    </div>
+    <div class="col-lg-5 text-center text-lg-end mt-4 mt-lg-0">
+      <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=900&q=80"
+           class="img-fluid rounded-4 shadow-lg" alt="Front-End Developer at work">
+    </div>
+  </div>
+</section>
+
+<section class="mb-5">
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card feature-card h-100 p-3">
+        <div class="card-body">
+          <h3 class="card-title h4 mb-3">Адаптивні інтерфейси</h3>
+          <p class="card-text">
+            Створюю промо-сайти та лендінги з нуля, працюю з SCSS, Gulp, Figma для швидкого дизайну та верстки.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card feature-card h-100 p-3">
+        <div class="card-body">
+          <h3 class="card-title h4 mb-3">Інтеграції з REST API</h3>
+          <p class="card-text">
+            Працюю з Node.js, Postman, Apzeustrack та внутрішніми CMS для гнучких промо-кампаній.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card feature-card h-100 p-3">
+        <div class="card-body">
+          <h3 class="card-title h4 mb-3">Менторство</h3>
+          <p class="card-text">
+            Допомагаю молодшим розробникам розвивати навички, впроваджую структуру задач і code-review.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="row g-4 align-items-center">
+    <div class="col-lg-6">
+      <h2 class="h3 mb-4">Ключові показники</h2>
+      <ul class="list-group list-group-flush bg-transparent">
+        <li class="list-group-item bg-transparent px-0">
+          <strong>3+</strong> роки комерційного досвіду у front-end розробці.
+        </li>
+        <li class="list-group-item bg-transparent px-0">
+          <strong>2x</strong> прискорення завантаження сторінок завдяки оптимізації логіки.
+        </li>
+        <li class="list-group-item bg-transparent px-0">
+          <strong>3</strong> менторованих джуніорів, що успішно вийшли на проєкти.
+        </li>
+      </ul>
+    </div>
+    <div class="col-lg-6">
+      <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-lg">
+        <iframe src="https://www.youtube.com/embed/Q33KBiDriJY" title="Front-End Development" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+

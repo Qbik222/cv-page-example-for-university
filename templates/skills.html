@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Yurii Ihnatov | Навички{% endblock %}
+
+{% block content %}
+<section class="mb-5">
+  <div class="text-center mb-4">
+    <h1 class="display-6 fw-semibold">Технічний стек</h1>
+    <p class="lead">Інструменти та технології, з якими працюю щоденно.</p>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div class="card feature-card h-100 p-3">
+        <div class="card-body">
+          <h2 class="h5 mb-3">Front-End</h2>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent px-0">HTML5, CSS3, SASS/SCSS</li>
+            <li class="list-group-item bg-transparent px-0">JavaScript (ES6+), TypeScript (базово)</li>
+            <li class="list-group-item bg-transparent px-0">React, компонентний підхід, Hooks</li>
+            <li class="list-group-item bg-transparent px-0">Gulp, Webpack, Pug</li>
+            <li class="list-group-item bg-transparent px-0">Адаптивна верстка, доступність (a11y)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card feature-card h-100 p-3">
+        <div class="card-body">
+          <h2 class="h5 mb-3">Back-End & DevTools</h2>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent px-0">Node.js (REST API), Express</li>
+            <li class="list-group-item bg-transparent px-0">MongoDB, Mongoose</li>
+            <li class="list-group-item bg-transparent px-0">Postman, Swagger, API contract testing</li>
+            <li class="list-group-item bg-transparent px-0">Git, GitHub, CI/CD</li>
+            <li class="list-group-item bg-transparent px-0">Figma, робота з дизайн-системами</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mb-5">
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card post-card h-100">
+        <div class="card-body p-4">
+          <h2 class="h5 mb-3">М'які навички</h2>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2">• Mentorship — підтримка та розвиток колег.</li>
+            <li class="mb-2">• Teamwork — результативна співпраця з дизайнерами, backend та PM.</li>
+            <li class="mb-2">• Problem-solving — пошук оптимальних рішень під тиском дедлайнів.</li>
+            <li>• Responsibility — доведення задач до кінця, контроль якості на всіх етапах.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card post-card h-100">
+        <div class="card-body p-4">
+          <h2 class="h5 mb-3">Сертифікації та інструменти</h2>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2">• Postman API Fundamentals (2024).</li>
+            <li class="mb-2">• Internal workshops з продуктивності веб-додатків.</li>
+            <li class="mb-2">• Досвід роботи з Apzeustrack та іншими трекінговими платформами.</li>
+            <li>• Створення дизайн-прототипів і інтерактивних компонентів у Figma.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-cta text-center py-5 bg-white rounded-4 shadow-sm">
+  <h2 class="h4 mb-3">Шукаєте Middle Front-End розробника?</h2>
+  <p class="mb-4">Готовий долучитися до команди, що створює сміливі digital-рішення.</p>
+  <a class="btn btn-success btn-lg" href="{{ url_for('contact') }}">Зв'язатися</a>
+</section>
+{% endblock %}
+
