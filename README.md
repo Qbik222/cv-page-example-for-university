@@ -30,8 +30,10 @@
 │   ├── skills.html
 │   └── contact.html
 └── static/
-    └── css/
-        └── custom.css
+    ├── css/
+    │   └── custom.css
+    └── docs/
+        └── Yurii_Ihnatov_CV.pdf
 ```
 
 ## Запуск локально
@@ -51,4 +53,5 @@ python app.py
 - Скріншот IDE з кодом `app.py` і шаблонів.
 - Опис налаштування віртуального середовища та запуску.
 - Посилання на репозиторій або архів з проєктом.
+- Оновлений PDF (`static/docs/Yurii_Ihnatov_CV.pdf`) або власна версія.
 
