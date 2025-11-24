@@ -51,7 +51,7 @@ git push origin master
 - **Branch:** `master` (або ваша гілка)
 - **Runtime:** `Python 3`
 - **Build Command:** `pip install -r requirements.txt`
-- **Start Command:** `gunicorn app:create_app()`
+- **Start Command:** `gunicorn --bind 0.0.0.0:$PORT "app:create_app()"`
 
 **Advanced Settings (опційно):**
 - **Environment:** `Python 3`
