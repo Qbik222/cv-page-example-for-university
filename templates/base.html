@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="{{ lang }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,23 +16,28 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-        <ul class="navbar-nav">
+        <ul class="navbar-nav me-auto">
           <li class="nav-item">
-            <a class="nav-link" href="{{ url_for('home') }}">Головна</a>
+            <a class="nav-link" href="{{ url_for('home') }}">{{ t('nav_home') }}</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="{{ url_for('about') }}">Про резюме</a>
+            <a class="nav-link" href="{{ url_for('about') }}">{{ t('nav_about') }}</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="{{ url_for('experience') }}">Досвід</a>
+            <a class="nav-link" href="{{ url_for('experience') }}">{{ t('nav_experience') }}</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="{{ url_for('skills') }}">Навички</a>
+            <a class="nav-link" href="{{ url_for('skills') }}">{{ t('nav_skills') }}</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="{{ url_for('contact') }}">Контакти</a>
+            <a class="nav-link" href="{{ url_for('contact') }}">{{ t('nav_contact') }}</a>
           </li>
         </ul>
+        <div class="d-flex align-items-center">
+          <a href="{{ url_for('set_language', lang=other_lang) }}" class="btn btn-outline-secondary btn-sm">
+            {{ t('lang_switch') }}
+          </a>
+        </div>
       </div>
     </div>
   </nav>
@@ -52,10 +57,10 @@
 
   <footer class="bg-dark text-light py-4 mt-auto">
     <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
-      <span>&copy; {{ current_year if current_year is defined else 2025 }} Yurii Ihnatov. Всі права захищено.</span>
+      <span>&copy; {{ current_year if current_year is defined else 2025 }} Yurii Ihnatov. {{ t('footer_rights') }}</span>
       <div class="d-flex gap-3">
-        <a class="text-light text-decoration-none" href="{{ url_for('experience') }}#achievements">Досягнення</a>
-        <a class="text-light text-decoration-none" href="{{ url_for('contact') }}">Підтримка</a>
+        <a class="text-light text-decoration-none" href="{{ url_for('experience') }}#achievements">{{ t('footer_achievements') }}</a>
+        <a class="text-light text-decoration-none" href="{{ url_for('contact') }}">{{ t('footer_support') }}</a>
       </div>
     </div>
   </footer>

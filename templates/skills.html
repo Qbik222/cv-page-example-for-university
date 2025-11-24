@@ -1,25 +1,34 @@
 {% extends "base.html" %}
 
-{% block title %}Yurii Ihnatov | Навички{% endblock %}
+{% block title %}{{ t('skills_title') }}{% endblock %}
 
 {% block content %}
 <section class="mb-5">
   <div class="text-center mb-4">
-    <h1 class="display-6 fw-semibold">Технічний стек</h1>
-    <p class="lead">Інструменти та технології, з якими працюю щоденно.</p>
+    <h1 class="display-6 fw-semibold">{{ t('skills_main_title') }}</h1>
+    <p class="lead">{{ t('skills_subtitle') }}</p>
   </div>
 
   <div class="row g-4">
     <div class="col-lg-6">
       <div class="card feature-card h-100 p-3">
         <div class="card-body">
-          <h2 class="h5 mb-3">Front-End</h2>
+          <h2 class="h5 mb-3">{{ t('skills_frontend_title') }}</h2>
           <ul class="list-group list-group-flush">
-            <li class="list-group-item bg-transparent px-0">HTML5, CSS3, SASS/SCSS</li>
-            <li class="list-group-item bg-transparent px-0">JavaScript (ES6+), TypeScript (базово)</li>
-            <li class="list-group-item bg-transparent px-0">React, компонентний підхід, Hooks</li>
-            <li class="list-group-item bg-transparent px-0">Gulp, Webpack, Pug</li>
-            <li class="list-group-item bg-transparent px-0">Адаптивна верстка, доступність (a11y)</li>
+            <li class="list-group-item bg-transparent px-0">JavaScript (ES6+)</li>
+            <li class="list-group-item bg-transparent px-0">HTML5, CSS3</li>
+            <li class="list-group-item bg-transparent px-0">SCSS/SASS</li>
+            <li class="list-group-item bg-transparent px-0">Pug templating</li>
+            <li class="list-group-item bg-transparent px-0">Responsive & adaptive layout</li>
+            <li class="list-group-item bg-transparent px-0">DOM optimizations</li>
+            <li class="list-group-item bg-transparent px-0">Web animations (CSS keyframes, JS-driven animations)</li>
+            <li class="list-group-item bg-transparent px-0">Gulp-based build pipelines</li>
+            <li class="list-group-item bg-transparent px-0">Promo-game UI development</li>
+            <li class="list-group-item bg-transparent px-0">Performance profiling & micro-optimizations</li>
+            <li class="list-group-item bg-transparent px-0">Integration of translations/localization systems</li>
+            <li class="list-group-item bg-transparent px-0">State handling via localStorage / sessionStorage</li>
+            <li class="list-group-item bg-transparent px-0">React (component systems, effects, state syncing)</li>
+            <li class="list-group-item bg-transparent px-0">Angular (structure, components, services, routing)</li>
           </ul>
         </div>
       </div>
@@ -27,13 +36,15 @@
     <div class="col-lg-6">
       <div class="card feature-card h-100 p-3">
         <div class="card-body">
-          <h2 class="h5 mb-3">Back-End & DevTools</h2>
+          <h2 class="h5 mb-3">{{ t('skills_backend_title') }}</h2>
           <ul class="list-group list-group-flush">
-            <li class="list-group-item bg-transparent px-0">Node.js (REST API), Express</li>
-            <li class="list-group-item bg-transparent px-0">MongoDB, Mongoose</li>
-            <li class="list-group-item bg-transparent px-0">Postman, Swagger, API contract testing</li>
-            <li class="list-group-item bg-transparent px-0">Git, GitHub, CI/CD</li>
-            <li class="list-group-item bg-transparent px-0">Figma, робота з дизайн-системами</li>
+            <li class="list-group-item bg-transparent px-0">Node.js</li>
+            <li class="list-group-item bg-transparent px-0">Koa (primary framework)</li>
+            <li class="list-group-item bg-transparent px-0">Express (basic)</li>
+            <li class="list-group-item bg-transparent px-0">MongoDB (schemas, CRUD, aggregations, indexes)</li>
+            <li class="list-group-item bg-transparent px-0">WebSockets (real-time counters, betting systems)</li>
+            <li class="list-group-item bg-transparent px-0">API design & documentation (JSON contracts)</li>
+            <li class="list-group-item bg-transparent px-0">Cron tasks (scheduled events, automated data updates)</li>
           </ul>
         </div>
       </div>
@@ -43,28 +54,53 @@
 
 <section class="mb-5">
   <div class="row g-4">
-    <div class="col-md-6">
-      <div class="card post-card h-100">
-        <div class="card-body p-4">
-          <h2 class="h5 mb-3">М'які навички</h2>
-          <ul class="list-unstyled mb-0">
-            <li class="mb-2">• Mentorship — підтримка та розвиток колег.</li>
-            <li class="mb-2">• Teamwork — результативна співпраця з дизайнерами, backend та PM.</li>
-            <li class="mb-2">• Problem-solving — пошук оптимальних рішень під тиском дедлайнів.</li>
-            <li>• Responsibility — доведення задач до кінця, контроль якості на всіх етапах.</li>
+    <div class="col-lg-6">
+      <div class="card feature-card h-100 p-3">
+        <div class="card-body">
+          <h2 class="h5 mb-3">{{ t('skills_infrastructure_title') }}</h2>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent px-0">PM2</li>
+            <li class="list-group-item bg-transparent px-0">Nginx</li>
+            <li class="list-group-item bg-transparent px-0">Deployment & server configuration</li>
           </ul>
         </div>
       </div>
     </div>
-    <div class="col-md-6">
+    <div class="col-lg-6">
+      <div class="card feature-card h-100 p-3">
+        <div class="card-body">
+          <h2 class="h5 mb-3">{{ t('skills_tooling_title') }}</h2>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent px-0">Git, GitHub</li>
+            <li class="list-group-item bg-transparent px-0">Figma (UI understanding, layout reading)</li>
+            <li class="list-group-item bg-transparent px-0">Performance debugging</li>
+            <li class="list-group-item bg-transparent px-0">Cross-browser challenges</li>
+            <li class="list-group-item bg-transparent px-0">Production bug fixing</li>
+            <li class="list-group-item bg-transparent px-0">Postman (testing, automation)</li>
+            <li class="list-group-item bg-transparent px-0">Jest (unit tests)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mb-5">
+  <div class="row g-4">
+    <div class="col-md-12">
       <div class="card post-card h-100">
         <div class="card-body p-4">
-          <h2 class="h5 mb-3">Сертифікації та інструменти</h2>
+          <h2 class="h5 mb-3">{{ t('skills_soft_title') }}</h2>
           <ul class="list-unstyled mb-0">
-            <li class="mb-2">• Postman API Fundamentals (2024).</li>
-            <li class="mb-2">• Internal workshops з продуктивності веб-додатків.</li>
-            <li class="mb-2">• Досвід роботи з Apzeustrack та іншими трекінговими платформами.</li>
-            <li>• Створення дизайн-прототипів і інтерактивних компонентів у Figma.</li>
+            <li class="mb-2">• {{ t('skills_soft1') }}</li>
+            <li class="mb-2">• {{ t('skills_soft2') }}</li>
+            <li class="mb-2">• {{ t('skills_soft3') }}</li>
+            <li class="mb-2">• {{ t('skills_soft4') }}</li>
+            <li class="mb-2">• {{ t('skills_soft5') }}</li>
+            <li class="mb-2">• {{ t('skills_soft6') }}</li>
+            <li class="mb-2">• {{ t('skills_soft7') }}</li>
+            <li class="mb-2">• {{ t('skills_soft8') }}</li>
+            <li>• {{ t('skills_soft9') }}</li>
           </ul>
         </div>
       </div>
@@ -73,9 +109,8 @@
 </section>
 
 <section class="contact-cta text-center py-5 bg-white rounded-4 shadow-sm">
-  <h2 class="h4 mb-3">Шукаєте Middle Front-End розробника?</h2>
-  <p class="mb-4">Готовий долучитися до команди, що створює сміливі digital-рішення.</p>
-  <a class="btn btn-success btn-lg" href="{{ url_for('contact') }}">Зв'язатися</a>
+  <h2 class="h4 mb-3">{{ t('skills_cta_title') }}</h2>
+  <p class="mb-4">{{ t('skills_cta_desc') }}</p>
+  <a class="btn btn-success btn-lg" href="{{ url_for('contact') }}">{{ t('skills_cta_button') }}</a>
 </section>
 {% endblock %}
-

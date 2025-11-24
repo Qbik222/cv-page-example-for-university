@@ -1,80 +1,89 @@
 {% extends "base.html" %}
 
-{% block title %}Yurii Ihnatov | Досвід{% endblock %}
+{% block title %}{{ t('experience_title') }}{% endblock %}
 
 {% block content %}
 <section class="mb-5">
   <div class="text-center mb-4">
-    <h1 class="display-6 fw-semibold">Професійний досвід</h1>
-    <p class="lead">Комерційні проєкти у сферах iGaming, affiliate-маркетингу та SaaS.</p>
+    <h1 class="display-6 fw-semibold">{{ t('experience_main_title') }}</h1>
+    <p class="lead">{{ t('experience_subtitle') }}</p>
   </div>
 
   <div class="card post-card mb-4">
     <div class="card-body p-4">
       <div class="d-flex flex-column flex-md-row justify-content-between">
         <div>
-          <h2 class="h4 mb-1">Favbet — Front-End Developer</h2>
-          <p class="text-muted mb-2">2022 — теперішній час | Київ, Україна</p>
+          <h2 class="h4 mb-1">{{ t('experience_favbet_title') }}</h2>
+          <p class="text-muted mb-2">{{ t('experience_favbet_period') }} | {{ t('experience_favbet_location') }}</p>
         </div>
         <span class="badge bg-success align-self-start">Middle</span>
       </div>
       <p class="mb-3">
-        Розробка промо-проєктів для букмекерської платформи, інтеграція з REST API, оптимізація взаємодії між фронтом і беком.
+        {{ t('experience_favbet_desc') }}
       </p>
+      <h3 class="h6 mb-3">{{ t('experience_responsibilities') }}</h3>
       <ul class="list-unstyled mb-0">
-        <li class="mb-2">• Побудував SPA-промо з анімацією, що витримує високі пікові навантаження.</li>
-        <li class="mb-2">• Оптимізував front/back логіку — сторінки почали вантажитися у 2 рази швидше.</li>
-        <li class="mb-2">• Настроїв Gulp-пайплайн, автоматизував збірки та деплой у внутрішню CMS.</li>
-        <li>• Наставляю трьох junior-розробників: code review, парне програмування, план розвитку.</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp1') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp2') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp3') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp4') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp5') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp6') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp7') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp8') }}</li>
+        <li class="mb-2">• {{ t('experience_favbet_resp9') }}</li>
+        <li>• {{ t('experience_favbet_resp10') }}</li>
       </ul>
     </div>
   </div>
 
   <div class="card post-card mb-4">
     <div class="card-body p-4">
-      <div class="d-flex flex-column flex-md-row justify-content-between">
-        <div>
-          <h2 class="h4 mb-1">HollyAff — Front-End Developer</h2>
-          <p class="text-muted mb-2">2021 — 2022 | Remote</p>
+      <h3 class="h5 mb-3">{{ t('experience_projects_title') }}:</h3>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2">• {{ t('experience_projects1') }}</li>
+            <li class="mb-2">• {{ t('experience_projects2') }}</li>
+            <li>• {{ t('experience_projects3') }}</li>
+          </ul>
         </div>
-        <span class="badge bg-primary align-self-start">Mid-level</span>
+        <div class="col-md-6">
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2">• {{ t('experience_projects4') }}</li>
+            <li class="mb-2">• {{ t('experience_projects5') }}</li>
+            <li>• {{ t('experience_projects6') }}</li>
+          </ul>
+        </div>
       </div>
-      <p class="mb-3">
-        Розробка та підтримка лендінгів для affiliate-маркетингу, робота з Apzeustrack, керування доменами.
-      </p>
-      <ul class="list-unstyled mb-0">
-        <li class="mb-2">• Створював адаптивні сторінки з урахуванням маркетингової аналітики та A/B-тестів.</li>
-        <li class="mb-2">• Інтегрував трекінгові системи, налаштовував цільові сторінки під рекламні кампанії.</li>
-        <li>• Працював з HTML, CSS, JavaScript, jQuery, Git/GitHub, доменним менеджментом.</li>
-      </ul>
     </div>
   </div>
 </section>
 
 <section id="achievements" class="mb-5">
-  <h2 class="h4 mb-4">Ключові досягнення</h2>
+  <h2 class="h4 mb-4">{{ t('experience_achievements_title') }}</h2>
   <div class="row g-4">
     <div class="col-md-4">
       <div class="card feature-card h-100 p-3">
         <div class="card-body">
-          <h3 class="h5">2× швидкість</h3>
-          <p>Оптимізував завантаження промо-кампаній завдяки рефакторингу фронт/бек логіки.</p>
+          <h3 class="h5">{{ t('experience_achievement1_title') }}</h3>
+          <p>{{ t('experience_achievement1_desc') }}</p>
         </div>
       </div>
     </div>
     <div class="col-md-4">
       <div class="card feature-card h-100 p-3">
         <div class="card-body">
-          <h3 class="h5">Менторинг</h3>
-          <p>Створив план розвитку для junior-розробників, проводжу регулярні рев'ю та knowledge sharing.</p>
+          <h3 class="h5">{{ t('experience_achievement2_title') }}</h3>
+          <p>{{ t('experience_achievement2_desc') }}</p>
         </div>
       </div>
     </div>
     <div class="col-md-4">
       <div class="card feature-card h-100 p-3">
         <div class="card-body">
-          <h3 class="h5">Структура процесів</h3>
-          <p>Перепланував задачі у продуктовому беклозі, що підвищило прозорість і швидкість виконання.</p>
+          <h3 class="h5">{{ t('experience_achievement3_title') }}</h3>
+          <p>{{ t('experience_achievement3_desc') }}</p>
         </div>
       </div>
     </div>
@@ -82,25 +91,24 @@
 </section>
 
 <section>
-  <h2 class="h4 mb-4">Інструменти та середовище</h2>
+  <h2 class="h4 mb-4">{{ t('specialization_title') }}</h2>
   <div class="row g-4">
     <div class="col-md-6">
       <div class="card h-100 feature-card p-3">
         <div class="card-body">
-          <h3 class="h5">Командна робота</h3>
-          <p>Scrum, Jira, Confluence, щоденні синки, спринт-планування та ретро.</p>
+          <h3 class="h5">{{ t('specialization_promo_title') }}</h3>
+          <p>{{ t('specialization_promo_desc') }}</p>
         </div>
       </div>
     </div>
     <div class="col-md-6">
       <div class="card h-100 feature-card p-3">
         <div class="card-body">
-          <h3 class="h5">Технічні інструменти</h3>
-          <p>Gulp, GitHub Actions, Postman, CI/CD пайплайни, робота з CMS та трекерами.</p>
+          <h3 class="h5">{{ t('specialization_realtime_title') }}</h3>
+          <p>{{ t('specialization_realtime_desc') }}</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 {% endblock %}
-

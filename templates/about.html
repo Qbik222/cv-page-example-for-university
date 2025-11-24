@@ -1,19 +1,29 @@
 {% extends "base.html" %}
 
-{% block title %}Yurii Ihnatov | Про резюме{% endblock %}
+{% block title %}{{ t('about_title') }}{% endblock %}
 
 {% block content %}
 <section class="mb-5">
   <div class="row g-4 align-items-center">
     <div class="col-lg-6">
-      <h1 class="display-6 fw-bold mb-3">Привіт, я Юрій</h1>
-      <p class="lead">
-        Middle Front-End Developer з Києва. Працюю над промо-кампаніями, інтеграціями з REST API та
-        оптимізую продуктивність продуктів Favbet і HollyAff.
+      <h1 class="display-6 fw-bold mb-3">{{ t('about_hello') }}</h1>
+      <p class="lead mb-3">
+        <strong>{{ t('about_role') }}</strong>
+      </p>
+      <p class="mb-3">
+        {{ t('about_summary') }}
+      </p>
+      <p class="mb-3">
+        {{ t('about_focus') }}
+      </p>
+      <p class="mb-3">
+        {{ t('about_comfortable') }}
+      </p>
+      <p class="mb-3">
+        {{ t('about_delivered') }}
       </p>
       <p>
-        Маю сильний бекграунд у сучасному JavaScript, React, Node.js. Окрім розробки, займаюсь навчанням
-        молодших колег та впорядкуванням процесів у команді.
+        {{ t('about_mentors') }}
       </p>
     </div>
     <div class="col-lg-6">
@@ -24,29 +34,29 @@
 </section>
 
 <section class="mb-5">
-  <h2 class="h4 mb-4">Що мене вирізняє</h2>
+  <h2 class="h4 mb-4">{{ t('about_what_sets_apart') }}</h2>
   <div class="row g-4">
     <div class="col-md-4">
       <div class="card h-100 feature-card p-3">
         <div class="card-body">
-          <h3 class="h5">Результат</h3>
-          <p>Оптимізував front/back логіку та скоротив час завантаження сторінок удвічі.</p>
+          <h3 class="h5">{{ t('about_strength1_title') }}</h3>
+          <p>{{ t('about_strength1_desc') }}</p>
         </div>
       </div>
     </div>
     <div class="col-md-4">
       <div class="card h-100 feature-card p-3">
         <div class="card-body">
-          <h3 class="h5">Системність</h3>
-          <p>Налагодив структуру задач і процесів, що прискорило розробку та зробило її прозорішою.</p>
+          <h3 class="h5">{{ t('about_strength2_title') }}</h3>
+          <p>{{ t('about_strength2_desc') }}</p>
         </div>
       </div>
     </div>
     <div class="col-md-4">
       <div class="card h-100 feature-card p-3">
         <div class="card-body">
-          <h3 class="h5">Менторство</h3>
-          <p>Допоміг трьом junior-розробникам адаптуватися та впевнено працювати у продакшені.</p>
+          <h3 class="h5">{{ t('about_strength3_title') }}</h3>
+          <p>{{ t('about_strength3_desc') }}</p>
         </div>
       </div>
     </div>
@@ -54,17 +64,16 @@
 </section>
 
 <section>
-  <h2 class="h4 mb-4">Освіта та розвиток</h2>
+  <h2 class="h4 mb-4">{{ t('education_title') }}</h2>
   <div class="timeline">
     <div class="timeline-item">
-      <h3 class="h6 mb-1">2023 — теперішній час</h3>
-      <p>Державний торговельно-економічний університет — магістерська програма з програмної інженерії.</p>
+      <h3 class="h6 mb-1">{{ t('education_item1_period') }}</h3>
+      <p>{{ t('education_item1_desc') }}</p>
     </div>
     <div class="timeline-item">
-      <h3 class="h6 mb-1">2022 — теперішній час</h3>
-      <p>Комерційні проєкти, курси та конференції з JavaScript, React, Node.js, оптимізації продуктивності.</p>
+      <h3 class="h6 mb-1">{{ t('education_item2_period') }}</h3>
+      <p>{{ t('education_item2_desc') }}</p>
     </div>
   </div>
 </section>
 {% endblock %}
-

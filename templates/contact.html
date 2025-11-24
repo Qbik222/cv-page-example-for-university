@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Yurii Ihnatov | Контакти{% endblock %}
+{% block title %}{{ t('contact_title') }}{% endblock %}
 
 {% block content %}
 <section class="mb-5">
@@ -8,33 +8,33 @@
     <div class="col-lg-6">
       <div class="card contact-card h-100">
         <div class="card-body p-4">
-          <h1 class="h3 mb-3">Зв'язатися зі мною</h1>
+          <h1 class="h3 mb-3">{{ t('contact_main_title') }}</h1>
           <p class="text-muted">
-            Я відкритий до пропозицій Middle Front-End вакансій та фриланс-проєктів. Заповніть форму — відповім протягом робочого дня.
+            {{ t('contact_desc') }}
           </p>
           <form method="post" novalidate>
             <div class="mb-3">
-              <label for="name" class="form-label">Ім'я</label>
+              <label for="name" class="form-label">{{ t('contact_name') }}</label>
               <input type="text" class="form-control" id="name" name="name" required>
             </div>
             <div class="mb-3">
-              <label for="email" class="form-label">Email</label>
+              <label for="email" class="form-label">{{ t('contact_email') }}</label>
               <input type="email" class="form-control" id="email" name="email" required>
             </div>
             <div class="mb-3">
-              <label for="topic" class="form-label">Тема</label>
+              <label for="topic" class="form-label">{{ t('contact_topic') }}</label>
               <select class="form-select" id="topic" name="topic">
-                <option value="job">Вакансія</option>
-                <option value="project">Фриланс-проєкт</option>
-                <option value="mentorship">Менторство</option>
-                <option value="other">Інше</option>
+                <option value="job">{{ t('contact_topic_job') }}</option>
+                <option value="project">{{ t('contact_topic_project') }}</option>
+                <option value="mentorship">{{ t('contact_topic_mentorship') }}</option>
+                <option value="other">{{ t('contact_topic_other') }}</option>
               </select>
             </div>
             <div class="mb-4">
-              <label for="message" class="form-label">Повідомлення</label>
+              <label for="message" class="form-label">{{ t('contact_message') }}</label>
               <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
             </div>
-            <button type="submit" class="btn btn-success btn-lg w-100">Надіслати</button>
+            <button type="submit" class="btn btn-success btn-lg w-100">{{ t('contact_send') }}</button>
           </form>
         </div>
       </div>
@@ -42,43 +42,51 @@
     <div class="col-lg-6">
       <div class="card h-100 contact-card">
         <div class="card-body p-4">
-          <h2 class="h4 mb-3">Контактна інформація</h2>
-          <p class="mb-4">Київ, Україна (remote/flexible)</p>
+          <h2 class="h4 mb-3">{{ t('contact_info_title') }}</h2>
+          <p class="mb-4">{{ t('contact_location') }}</p>
           <ul class="list-unstyled mb-4">
             <li class="mb-2">
-              <strong>Телефон:</strong> <a class="text-decoration-none" href="tel:+380996691342">+38 099 669 13 42</a>
+              <strong>{{ t('contact_phone') }}:</strong> <a class="text-decoration-none" href="tel:+380996691342">+38 099 669 13 42</a>
             </li>
             <li class="mb-2">
-              <strong>Email:</strong> <a class="text-decoration-none" href="mailto:ignatovyw@gmail.com">ignatovyw@gmail.com</a>
+              <strong>{{ t('contact_email_label') }}:</strong> <a class="text-decoration-none" href="mailto:ignatovyw@gmail.com">ignatovyw@gmail.com</a>
             </li>
             <li class="mb-2">
-              <strong>Telegram:</strong> <a class="text-decoration-none" href="https://t.me/Qbik222" target="_blank" rel="noopener">@Qbik222</a>
+              <strong>{{ t('contact_telegram') }}:</strong> <a class="text-decoration-none" href="https://t.me/Qbik222" target="_blank" rel="noopener">@Qbik222</a>
             </li>
             <li class="mb-2">
-              <strong>GitHub:</strong> <a class="text-decoration-none" href="https://github.com/Qbik222" target="_blank" rel="noopener">github.com/Qbik222</a>
+              <strong>{{ t('contact_github') }}:</strong> <a class="text-decoration-none" href="https://github.com/Qbik222" target="_blank" rel="noopener">github.com/Qbik222</a>
             </li>
           </ul>
-          <div class="card post-card mb-4">
-            <div class="card-body">
-              <h3 class="h5 mb-2">Що в резюме</h3>
-              <ul class="list-unstyled mb-0 text-muted">
-                <li class="mb-1">• Продуктові кейси Favbet та HollyAff</li>
-                <li class="mb-1">• Технічні навички та стек</li>
-                <li class="mb-1">• Soft skills та менторство</li>
-                <li>• Освіта й сертифікації</li>
-              </ul>
+          <div class="resume-preview mb-4 p-4 rounded-4">
+            <div class="d-flex align-items-start gap-3">
+              <div class="resume-preview-icon">
+                <span>PDF</span>
+              </div>
+              <div>
+                <h3 class="h5 mb-2">{{ t('contact_resume_title') }}</h3>
+                <p class="text-muted mb-2">
+                  {{ t('contact_resume_desc') }}
+                </p>
+                <ul class="list-unstyled mb-0 text-muted small">
+                  <li class="mb-1">• {{ t('contact_resume_item1') }}</li>
+                  <li class="mb-1">• {{ t('contact_resume_item2') }}</li>
+                  <li class="mb-1">• {{ t('contact_resume_item3') }}</li>
+                  <li>• {{ t('contact_resume_item4') }}</li>
+                </ul>
+              </div>
             </div>
           </div>
           <div class="mb-4">
             <a class="btn btn-primary btn-lg w-100" href="{{ url_for('static', filename='docs/Yurii_Ihnatov_CV.pdf') }}" download>
-              Завантажити резюме (PDF)
+              {{ t('contact_download') }}
             </a>
             <p class="text-muted small mt-3 mb-0">
-              Останнє оновлення: листопад 2025. За потреби можу надати англомовну версію.
+              {{ t('contact_update_note') }}
             </p>
           </div>
           <p class="text-muted">
-            Пишіть у Telegram або на пошту, щоб домовитись про дзвінок чи співбесіду.
+            {{ t('contact_footer_note') }}
           </p>
         </div>
       </div>
@@ -86,4 +94,3 @@
   </div>
 </section>
 {% endblock %}
-

@@ -72,6 +72,10 @@ body {
   box-shadow: 0 0 0 4px #ffffff;
 }
 
+.carousel-caption{
+  backdrop-filter: blur(5px);
+}
+
 .post-card {
   border-radius: 1rem;
   overflow: hidden;
@@ -89,6 +93,25 @@ body {
   border: none;
   box-shadow: 0 12px 24px rgba(30, 64, 175, 0.15);
   overflow: hidden;
+}
+
+.resume-preview {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(30, 64, 175, 0.05));
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  box-shadow: 0 10px 24px rgba(30, 64, 175, 0.12);
+}
+
+.resume-preview-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--resume-primary);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 1px;
 }
 
 footer {
