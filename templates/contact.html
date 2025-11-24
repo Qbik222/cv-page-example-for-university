@@ -12,14 +12,16 @@
           <p class="text-muted">
             {{ t('contact_desc') }}
           </p>
-          <form method="post" novalidate>
+          <form method="post" id="contactForm" novalidate>
             <div class="mb-3">
               <label for="name" class="form-label">{{ t('contact_name') }}</label>
-              <input type="text" class="form-control" id="name" name="name" required>
+              <input type="text" class="form-control" id="name" name="name" required minlength="2" maxlength="100">
+              <div class="invalid-feedback"></div>
             </div>
             <div class="mb-3">
               <label for="email" class="form-label">{{ t('contact_email') }}</label>
-              <input type="email" class="form-control" id="email" name="email" required>
+              <input type="email" class="form-control" id="email" name="email" required maxlength="255">
+              <div class="invalid-feedback"></div>
             </div>
             <div class="mb-3">
               <label for="topic" class="form-label">{{ t('contact_topic') }}</label>
@@ -32,10 +34,141 @@
             </div>
             <div class="mb-4">
               <label for="message" class="form-label">{{ t('contact_message') }}</label>
-              <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+              <textarea class="form-control" id="message" name="message" rows="4" required minlength="10" maxlength="2000"></textarea>
+              <div class="invalid-feedback"></div>
             </div>
             <button type="submit" class="btn btn-success btn-lg w-100">{{ t('contact_send') }}</button>
           </form>
+          
+          <script>
+            (function() {
+              const form = document.getElementById('contactForm');
+              const nameInput = document.getElementById('name');
+              const emailInput = document.getElementById('email');
+              const messageInput = document.getElementById('message');
+              
+              // Validation messages (will be replaced with translations if needed)
+              const messages = {
+                nameRequired: '{{ t("validation_name_required") }}',
+                nameMin: '{{ t("validation_name_min") }}',
+                nameMax: '{{ t("validation_name_max") }}',
+                emailRequired: '{{ t("validation_email_required") }}',
+                emailInvalid: '{{ t("validation_email_invalid") }}',
+                emailMax: '{{ t("validation_email_max") }}',
+                messageRequired: '{{ t("validation_message_required") }}',
+                messageMin: '{{ t("validation_message_min") }}',
+                messageMax: '{{ t("validation_message_max") }}'
+              };
+              
+              function validateName() {
+                const name = nameInput.value.trim();
+                const feedback = nameInput.nextElementSibling;
+                
+                if (!name) {
+                  nameInput.classList.add('is-invalid');
+                  feedback.textContent = messages.nameRequired;
+                  return false;
+                } else if (name.length < 2) {
+                  nameInput.classList.add('is-invalid');
+                  feedback.textContent = messages.nameMin;
+                  return false;
+                } else if (name.length > 100) {
+                  nameInput.classList.add('is-invalid');
+                  feedback.textContent = messages.nameMax;
+                  return false;
+                } else {
+                  nameInput.classList.remove('is-invalid');
+                  nameInput.classList.add('is-valid');
+                  return true;
+                }
+              }
+              
+              function validateEmail() {
+                const email = emailInput.value.trim();
+                const feedback = emailInput.nextElementSibling;
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                
+                if (!email) {
+                  emailInput.classList.add('is-invalid');
+                  feedback.textContent = messages.emailRequired;
+                  return false;
+                } else if (!emailRegex.test(email)) {
+                  emailInput.classList.add('is-invalid');
+                  feedback.textContent = messages.emailInvalid;
+                  return false;
+                } else if (email.length > 255) {
+                  emailInput.classList.add('is-invalid');
+                  feedback.textContent = messages.emailMax;
+                  return false;
+                } else {
+                  emailInput.classList.remove('is-invalid');
+                  emailInput.classList.add('is-valid');
+                  return true;
+                }
+              }
+              
+              function validateMessage() {
+                const message = messageInput.value.trim();
+                const feedback = messageInput.nextElementSibling;
+                
+                if (!message) {
+                  messageInput.classList.add('is-invalid');
+                  feedback.textContent = messages.messageRequired;
+                  return false;
+                } else if (message.length < 10) {
+                  messageInput.classList.add('is-invalid');
+                  feedback.textContent = messages.messageMin;
+                  return false;
+                } else if (message.length > 2000) {
+                  messageInput.classList.add('is-invalid');
+                  feedback.textContent = messages.messageMax;
+                  return false;
+                } else {
+                  messageInput.classList.remove('is-invalid');
+                  messageInput.classList.add('is-valid');
+                  return true;
+                }
+              }
+              
+              // Real-time validation
+              nameInput.addEventListener('blur', validateName);
+              nameInput.addEventListener('input', function() {
+                if (nameInput.classList.contains('is-invalid')) {
+                  validateName();
+                }
+              });
+              
+              emailInput.addEventListener('blur', validateEmail);
+              emailInput.addEventListener('input', function() {
+                if (emailInput.classList.contains('is-invalid')) {
+                  validateEmail();
+                }
+              });
+              
+              messageInput.addEventListener('blur', validateMessage);
+              messageInput.addEventListener('input', function() {
+                if (messageInput.classList.contains('is-invalid')) {
+                  validateMessage();
+                }
+              });
+              
+              // Form submission validation
+              form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const isNameValid = validateName();
+                const isEmailValid = validateEmail();
+                const isMessageValid = validateMessage();
+                
+                if (isNameValid && isEmailValid && isMessageValid) {
+                  form.submit();
+                } else {
+                  form.classList.add('was-validated');
+                }
+              });
+            })();
+          </script>
         </div>
       </div>
     </div>

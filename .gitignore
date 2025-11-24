@@ -1,12 +1,29 @@
 # Python
 __pycache__/
 *.py[cod]
-
-# Environments
+*$py.class
+*.so
+.Python
 venv/
-.env
+env/
+ENV/
 .venv
 
-# OS files
-.DS_Store
+# Flask
+instance/
+.webassets-cache
 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local

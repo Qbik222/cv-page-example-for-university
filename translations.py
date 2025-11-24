@@ -130,6 +130,17 @@ TRANSLATIONS = {
         'contact_footer_note': 'Пишіть у Telegram або на пошту, щоб домовитись про дзвінок чи співбесіду.',
         'contact_success': 'Дякую за повідомлення! Скоро з вами зв\'яжусь.',
         
+        # Validation messages
+        'validation_name_required': 'Ім\'я є обов\'язковим полем.',
+        'validation_name_min': 'Ім\'я повинно містити мінімум 2 символи.',
+        'validation_name_max': 'Ім\'я не може перевищувати 100 символів.',
+        'validation_email_required': 'Email є обов\'язковим полем.',
+        'validation_email_invalid': 'Будь ласка, введіть коректний email адрес.',
+        'validation_email_max': 'Email не може перевищувати 255 символів.',
+        'validation_message_required': 'Повідомлення є обов\'язковим полем.',
+        'validation_message_min': 'Повідомлення повинно містити мінімум 10 символів.',
+        'validation_message_max': 'Повідомлення не може перевищувати 2000 символів.',
+        
         # Footer
         'footer_rights': 'Всі права захищено.',
         'footer_achievements': 'Досягнення',
@@ -280,6 +291,17 @@ TRANSLATIONS = {
         'contact_update_note': 'Last updated: November 2025. Can provide English version if needed.',
         'contact_footer_note': 'Write to Telegram or email to arrange a call or interview.',
         'contact_success': 'Thank you for your message! I will contact you soon.',
+        
+        # Validation messages
+        'validation_name_required': 'Name is required.',
+        'validation_name_min': 'Name must be at least 2 characters long.',
+        'validation_name_max': 'Name cannot exceed 100 characters.',
+        'validation_email_required': 'Email is required.',
+        'validation_email_invalid': 'Please enter a valid email address.',
+        'validation_email_max': 'Email cannot exceed 255 characters.',
+        'validation_message_required': 'Message is required.',
+        'validation_message_min': 'Message must be at least 10 characters long.',
+        'validation_message_max': 'Message cannot exceed 2000 characters.',
         
         # Footer
         'footer_rights': 'All rights reserved.',
